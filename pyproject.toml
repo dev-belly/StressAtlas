@@ -7,7 +7,7 @@ name = "stressatlas"
 version = "0.1.0"
 description = "Credit portfolio scenarios with paired Monte Carlo and discrete-tail attribution"
 requires-python = ">=3.11"
-license = {text = "MIT"}
+license = "MIT"
 dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2"]
 
 [project.optional-dependencies]
